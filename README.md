@@ -1,17 +1,13 @@
-這是我第一個 GitHub 練習專案。
 
-## 專案目的
+## 我的 GitHub 學習紀錄
 
-透過實際操作，學習 GitHub 的基本功能。
+目前已經完成：
 
-## 學習內容
+1. 建立 Repository
+2. 認識 GitHub 基本介面
+3. 學習 Commit
+4. 建立與切換 Branch
+5. Merge 合併分支
+6. 刪除不需要的 Branch
 
-- 建立 Repository
-- 建立 Branch
-- Commit 修改紀錄
-- Merge 合併分支
-- 刪除不需要的 Branch
-
-## 學習目標
-
-逐步熟悉 GitHub，提升自己的電腦操作能力。
+持續學習 GitHub，提升電腦操作能力！
