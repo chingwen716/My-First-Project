@@ -1,1 +1,9 @@
-This is my first merge practice.
+
+GitHub 第十一堂練習
+
+今天我學會了：
+1. 開啟既有檔案
+2. 修改檔案內容
+3. 使用 Commit 保存修改
+
+持續學習，讓自己更熟悉 GitHub！
