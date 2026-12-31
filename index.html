@@ -1,48 +1,109 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="zh-Hant">
+
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>我的第一個網站</title>
-    
-<style>
-    body {
-        background-color: #fff8f0;
-        font-family: Arial, sans-serif;
-        color: #444444;
-    }
 
-    h1 {
-        color: #d2691e;
-        text-align: center;
-    }
+    <style>
+        /* 整個網頁的基本設定 */
+        body {
+            background-color: #fff8f0;
+            font-family: Arial, "Microsoft JhengHei", sans-serif;
+            color: #444444;
+            margin: 0;
+            padding: 30px;
+            line-height: 1.8;
+        }
 
-    h2 {
-        color: #4682b4;
-    }
+        /* 網頁主標題 */
+        h1 {
+            color: #d2691e;
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 30px;
+        }
 
-    p {
-        font-size: 18px;
-        line-height: 1.8;
-    }
-</style>
-    
+        /* 各區域標題 */
+        h2 {
+            color: #4682b4;
+            border-bottom: 2px solid #dce6f0;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+
+        /* 內文 */
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        /* 花朵圖片 */
+        img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            display: block;
+            border-radius: 15px;
+            margin: 20px auto;
+        }
+
+        /* 網站連結 */
+        a {
+            color: #d2691e;
+            font-size: 18px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #4682b4;
+            text-decoration: underline;
+        }
+
+        /* 分隔線 */
+        hr {
+            border: none;
+            border-top: 1px solid #dddddd;
+            margin: 30px 0;
+        }
+
+        /* 頁尾 */
+        footer {
+            text-align: center;
+            color: #888888;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+
 </head>
+
 <body>
 
     <h1>歡迎來到我的第一個網站！</h1>
 
     <h2>我的學習心得</h2>
 
-    <p>今天我已經成功建立自己的第一個網站！</p>
+    <p>
+        今天我已經成功建立自己的第一個網站！
+        透過 GitHub，我開始學習 HTML、CSS 和網頁設計。
+    </p>
 
     <hr>
 
     <h2>我喜歡的風景</h2>
 
+    <p>這是我喜歡的美麗花朵，希望每天都有好心情！</p>
+
     <img
         src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800"
-        alt="美麗的花朵"
-        width="400">
+        alt="美麗的花朵">
+
+    <hr>
 
     <h2>我常用的網站</h2>
 
@@ -58,5 +119,13 @@
         </a>
     </p>
 
+    <hr>
+
+    <footer>
+        <p>這是我的第一個 HTML + CSS 網站 🌷</p>
+        <p>持續學習，每天進步一點點！</p>
+    </footer>
+
 </body>
 </html>
+
