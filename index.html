@@ -20,11 +20,8 @@
             line-height: 1.8;
         }
 
-        /* 白色卡片設定 */
-  .container:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-    transition: all 0.3s ease; {
+ /* 白色卡片設定 */
+.container {
     background-color: white;
     width: 80%;
     max-width: 700px;
@@ -32,7 +29,14 @@
     padding: 30px;
     border-radius: 15px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        }
+    transition: all 0.3s ease;
+}
+
+/* 滑鼠移到卡片時 */
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
 
         /* 網頁主標題 */
         h1 {
